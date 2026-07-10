@@ -40,6 +40,17 @@ Conceptually, the system treats reasoning as a search problem over structured in
 
 This project is intended for research and experimentation. After preparing a Python environment with the required dependencies, run the main entry point with a scheduling dataset and the desired model or backend configuration. The repository includes the full pipeline, benchmark inputs, evaluation script, and sample logs under [swarm-calendar-planning-final](swarm-calendar-planning-final).
 
+## Key Highlights
+
+- Decentralized multi-agent planning with structured reasoning paths
+- Tree-of-Thought decomposition for branch-based search
+- ACO-guided branch selection with task-local pheromone updates
+- Deterministic verification for reliable scoring and evaluation
+
+## Quick Start
+
+This project is intended for research and experimentation. After preparing a Python environment with the required dependencies, run the main entry point with a scheduling dataset and the desired model or backend configuration. The repository includes the full pipeline, benchmark inputs, evaluation script, and sample logs under [swarm-calendar-planning-final](swarm-calendar-planning-final).
+
 ## Research Question
 
 The central research question is whether decentralized multi-agent SLM reasoning can improve constrained planning performance by combining:
